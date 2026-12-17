@@ -1,0 +1,31 @@
+{
+  "name": "dsh-mother",
+  "version": "0.1.0-rc7",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/PeisongXiao/dsh-mother.git" },
+  "type": "module",
+  "description": "An opt-in family and teaching space for DeepSeek Harness",
+  "engines": { "dsh": "^0.3.0-rc.2" },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "lib/*.js", "client.js", "cordis.patch.yml", "locale/*.json", "icon.svg", "README.md", "LICENSE", "docs/*.md", "VERIFICATION.md"],
+  "scripts": { "test": "node --test --test-concurrency=1 test/*.test.js" },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

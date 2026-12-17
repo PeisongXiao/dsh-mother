@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Mother fish",
+    "description": "Name, teach and review work in the main chat. Each fish gets a DSH workspace with its own sessions. Use Fish family for records, plugin permissions, diagnostics and backups. Requires Linux, Bubblewrap and a model. Automatic lessons are opt-in and use model tokens."
+  }
+}
